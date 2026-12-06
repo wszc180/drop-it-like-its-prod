@@ -1,0 +1,1 @@
+The production database is gone, but I can tell you exactly when: 03:12, the moment I typed DROP TABLE with the same confidence I used to promise you the backup was "definitely fine".
